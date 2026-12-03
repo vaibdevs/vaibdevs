@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vaibhav Pawar</h1>
-<h3 align="center">Software Engineer-I @ PowerUp Money · Making Systems Global 🌍</h3>
+<h3 align="center">Software Engineer-I @ PowerUp Money · Building Scalable FinTech Systems 🌍</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media.tenor.com/C9qukZqPPS4AAAAC/coding-typing.gif">
 
