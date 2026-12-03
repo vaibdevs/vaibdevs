@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vaibhav Pawar</h1>
-<h3 align="center">Software Engineer-I @ Clear · Making Systems Global 🌍</h3>
+<h3 align="center">Software Engineer-I @ PowerUp Money · Making Systems Global 🌍</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media.tenor.com/C9qukZqPPS4AAAAC/coding-typing.gif">
 
@@ -7,10 +7,11 @@
   <img src="https://komarev.com/ghpvc/?username=vaibdevs&label=Profile%20views&color=22c55e&style=flat" alt="vaibdevs" />
 </p>
 
-- 🔭 Currently working on **Global Workspace Migration @ Clear**
-- 🌍 Building systems that scale across **India, Europe, Malaysia, Middle East & GCC**
-- 🛠️ Designing **BPMN-based workflow orchestration** for Supply Chain applications
-- 🤖 Passionate about **Distributed Systems, AI Agents & Backend Engineering**
+- 🔭 Currently working as **Software Developer - 1 @ PowerUp Money**
+- 💰 Building technology in the **FinTech & Investment** space
+- 🛠️ Interested in **Backend Engineering, Distributed Systems & Scalable Architectures**
+- 🤖 Exploring **AI Agents, System Design & Event-Driven Architecture**
+- 🌍 Passionate about building reliable, scalable systems that solve real-world problems
 - 🏆 **4x Hackathon Winner** — SIH 2023, Innovation Week 2024, Walmart 2024, IIT-M 2025
 - ⭐ **Top 3.6%** on TopCoder · CGPA **9.50** @ VIT Vellore
 - 📄 Published research on **Audio Emotion Detection & Analysis**
